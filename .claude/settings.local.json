@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /Users/kacperdrozdz/Documents/Strony\\\\ dla\\\\ firm\\\\ z\\\\ NL/Przemyslaw_S && python3 -m http.server 8070:*)"
+    ]
+  }
+}
